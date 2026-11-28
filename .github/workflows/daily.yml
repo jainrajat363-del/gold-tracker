@@ -1,0 +1,32 @@
+name: Daily gold tracker
+
+on:
+  schedule:
+    # 01:30 UTC = 07:00 IST, Tuesday to Saturday (captures Monday-Friday US closes)
+    - cron: "30 1 * * 2-6"
+  workflow_dispatch:   # lets you press a "Run workflow" button manually
+
+permissions:
+  contents: write      # lets the job save data.json back to your repo
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fetch data and send alerts
+        run: python fetch_and_alert.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Save results to the repo
+        run: |
+          git config user.name "gold-tracker-bot"
+          git config user.email "gold-tracker-bot@users.noreply.github.com"
+          git add docs/data.json
+          git commit -m "Daily update" || echo "Nothing changed"
+          git push
