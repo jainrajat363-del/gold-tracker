@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Tracker</title>
+<style>
+  :root{--bg:#faf8f3;--card:#fff;--ink:#1d1b16;--mute:#6b665a;--line:#e6e1d3;--gold:#b8860b;--bad:#b3261e;--ok:#2e7d32;--warnbg:#fdecea}
+  @media (prefers-color-scheme:dark){:root{--bg:#15130f;--card:#201d17;--ink:#f1ede2;--mute:#a39d8c;--line:#35312a;--gold:#e0b341;--bad:#ff8a80;--ok:#81c784;--warnbg:#3a1f1c}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+  main{max-width:960px;margin:0 auto;padding:24px 16px 48px}
+  h1{font-size:1.6rem;margin:0}
+  h2{font-size:1.05rem;margin:32px 0 10px}
+  .sub{color:var(--mute);font-size:.9rem;margin-top:4px}
+  .demo{background:var(--warnbg);border:1px solid var(--bad);border-radius:8px;padding:10px 14px;margin:16px 0;font-size:.9rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+  .card .l{color:var(--mute);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+  .card .v{font-size:1.7rem;font-weight:650;margin:2px 0}
+  .card .n{color:var(--mute);font-size:.8rem}
+  svg{width:100%;height:42px;display:block;margin-top:6px}
+  .rule{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+  .rule.on{border-color:var(--bad);background:var(--warnbg)}
+  .pill{flex:none;font-size:.72rem;font-weight:700;padding:3px 9px;border-radius:99px;margin-top:2px}
+  .on .pill{background:var(--bad);color:#fff}
+  .off .pill{background:var(--line);color:var(--mute)}
+  .rule b{display:block}
+  .rule span{color:var(--mute);font-size:.88rem}
+  table{width:100%;border-collapse:collapse;font-size:.9rem}
+  td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--mute);font-weight:600;font-size:.8rem}
+  .empty{color:var(--mute)}
+  footer{margin-top:32px;color:var(--mute);font-size:.8rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>Gold Tracker</h1>
+  <div class="sub" id="updated">Loading...</div>
+  <div id="demo"></div>
+
+  <div class="grid" id="cards"></div>
+
+  <h2>Alert rules</h2>
+  <div id="rules"></div>
+
+  <h2>Alert history</h2>
+  <div id="log"></div>
+
+  <footer>Data: Yahoo Finance (gold, silver, dollar index) and FRED (real yield, breakeven inflation, 2-year yield). Gold and silver are futures closes, which track spot within a few dollars. Not investment advice.</footer>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const fmt = (n, d=2) => n == null ? "n/a" : Number(n).toLocaleString("en-US", {minimumFractionDigits:d, maximumFractionDigits:d});
+
+function spark(points){
+  if(!points || points.length < 2) return "";
+  const vals = points.map(p => p[1]), min = Math.min(...vals), max = Math.max(...vals);
+  const w = 200, h = 42, span = (max - min) || 1;
+  const pts = vals.map((v,i) => `${(i/(vals.length-1))*w},${h-3-((v-min)/span)*(h-6)}`).join(" ");
+  return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="var(--gold)" stroke-width="1.8" points="${pts}"/></svg>`;
+}
+
+function ratioHistory(h){
+  const silver = Object.fromEntries(h.silver);
+  return h.gold.filter(p => silver[p[0]]).map(p => [p[0], p[1]/silver[p[0]]]);
+}
+
+fetch("data.json?" + Date.now()).then(r => r.json()).then(d => {
+  const r = d.readings, h = d.history;
+  $("updated").textContent = "Last updated " + d.updated + " (data as of " + r.gold_date + ")";
+  if(d.demo) $("demo").innerHTML = '<div class="demo"><b>Sample data.</b> This is placeholder data so you can see the layout. It is replaced by real numbers after the first daily run.</div>';
+
+  const chg = v => v == null ? "" : (v > 0 ? "+" : "") + fmt(v) + " in 5 days";
+  const cards = [
+    ["Gold (USD/oz)", "$" + fmt(r.gold, 0), "", h.gold],
+    ["Silver (USD/oz)", "$" + fmt(r.silver), "", h.silver],
+    ["Gold/silver ratio", fmt(r.ratio, 1), "Average since 1985: 69.5", ratioHistory(h)],
+    ["Dollar index (DXY)", fmt(r.dxy), "Bullish below 100, bearish above 105", h.dxy],
+    ["10-yr real yield (TIPS)", fmt(r.tips10) + "%", chg(r.tips10_week_change), h.tips10],
+    ["2-yr Treasury yield", fmt(r.dgs2) + "%", chg(r.dgs2_week_change), h.dgs2],
+    ["10-yr breakeven inflation", fmt(r.breakeven) + "%", "", h.breakeven],
+  ];
+  $("cards").innerHTML = cards.map(c => `<div class="card"><div class="l">${c[0]}</div><div class="v">${c[1]}</div><div class="n">${c[2] || "&nbsp;"}</div>${spark(c[3])}</div>`).join("");
+
+  $("rules").innerHTML = d.rules.map(x => `<div class="rule ${x.active ? "on" : "off"}"><div class="pill">${x.active ? "TRIGGERED" : "OK"}</div><div><b>${x.name}</b><span>${x.detail}</span></div></div>`).join("");
+
+  $("log").innerHTML = d.alert_log.length
+    ? `<table><tr><th>Date</th><th>Alert</th><th>Detail</th></tr>${d.alert_log.map(a => `<tr><td>${a.date}</td><td>${a.rule}</td><td>${a.detail}</td></tr>`).join("")}</table>`
+    : '<div class="empty">No alerts yet.</div>';
+}).catch(() => { $("updated").textContent = "Could not load data.json. See SETUP.md, troubleshooting."; });
+</script>
+</body>
+</html>
