@@ -1,0 +1,43 @@
+{
+  "thresholds": {
+    "gold_floor": 3870,
+    "ratio_ceiling": 80,
+    "dxy_low": 100,
+    "dxy_high": 105,
+    "tips_week_move": 0.25,
+    "two_year_week_move": 0.15,
+    "vix_high": 30,
+    "stale_days": 5,
+    "regime_normal_corr": -0.25,
+    "regime_broken_corr": 0.05,
+    "scenario_bull_alert_pct": 50,
+    "scenario_bear_alert_pct": 40
+  },
+  "alerts": {
+    "notify_on_clear": true,
+    "weekly_summary_day": "Saturday",
+    "event_reminder_days": 3
+  },
+  "scenario": {
+    "prior_bull": 0.3,
+    "prior_base": 0.45,
+    "prior_bear": 0.25,
+    "sensitivity": 1.2
+  },
+  "manual_inputs": {
+    "central_bank_buying": 1,
+    "geopolitical_risk": 0
+  },
+  "events": [
+    {
+      "date": "2026-12-09",
+      "name": "Fed rate decision (FOMC)",
+      "note": "Second day of the Dec 8-9 meeting"
+    },
+    {
+      "date": "2027-01-29",
+      "name": "World Gold Council Q4 2026 Gold Demand Trends",
+      "note": "Approximate date; central-bank buying figures. Check gold.org"
+    }
+  ]
+}
