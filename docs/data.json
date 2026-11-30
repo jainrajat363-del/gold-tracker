@@ -1,29 +1,29 @@
 {
  "demo": false,
- "updated": "2026-11-30 07:42 UTC",
+ "updated": "2026-11-30 12:21 UTC",
  "readings": {
-  "gold": 3689.1,
-  "silver": 44.44,
-  "ratio": 83.0,
+  "gold": 3668.9,
+  "silver": 43.87,
+  "ratio": 83.6,
   "gold_date": "2026-11-30",
-  "gold_day_pct": 1.36,
-  "gold_week_pct": 4.94,
-  "dxy": 104.19,
+  "gold_day_pct": 0.81,
+  "gold_week_pct": 4.37,
+  "dxy": 104.27,
   "tips10": 2.73,
   "tips10_week_change": -0.15,
   "dgs2": 4.61,
   "dgs2_week_change": -0.19,
   "breakeven": 2.15,
-  "usdinr": 92.51,
-  "gold_inr_10g": 109726,
+  "usdinr": 92.32,
+  "gold_inr_10g": 108899,
   "tips5": 2.52,
   "curve": 0.25,
   "fedfunds": 3.88,
-  "vix": 23.81,
-  "oil": 83.73,
+  "vix": 23.92,
+  "oil": 83.54,
   "spx": 7297.0,
   "gdx": 79.18,
-  "gold_inr_week_pct": 4.76
+  "gold_inr_week_pct": 3.97
  },
  "trend": {
   "ma50": 4034.0,
@@ -32,14 +32,14 @@
   "above_ma200": false,
   "high52": 5318.0,
   "low52": 3515.0,
-  "drawdown_from_52w_high_pct": -30.6,
+  "drawdown_from_52w_high_pct": -31.0,
   "new_52w_high": false,
   "new_52w_low": false,
   "ath_monthly": 5277.89,
-  "drawdown_from_ath_pct": -30.1
+  "drawdown_from_ath_pct": -30.5
  },
  "context": {
-  "ratio_percentile": 84,
+  "ratio_percentile": 85,
   "ratio_mean": 69.5,
   "years": 42
  },
@@ -60,7 +60,7 @@
    {
     "name": "US dollar",
     "score": -1,
-    "why": "DXY 104.2, +2.3% over 20 days (weaker is bullish)"
+    "why": "DXY 104.3, +2.3% over 20 days (weaker is bullish)"
    },
    {
     "name": "Fed path (2-yr yield)",
@@ -75,7 +75,7 @@
    {
     "name": "Price trend",
     "score": -1,
-    "why": "Gold $3,689 vs 200-day average $4,409"
+    "why": "Gold $3,669 vs 200-day average $4,409"
    },
    {
     "name": "Central-bank buying (you set)",
@@ -100,7 +100,7 @@
    "level": "critical",
    "name": "Gold closes below $3,870",
    "active": true,
-   "detail": "Gold is $3,689. Below this the next support is roughly $3,400-3,500."
+   "detail": "Gold is $3,669. Below this the next support is roughly $3,400-3,500."
   },
   {
    "id": "tips_move",
@@ -114,14 +114,14 @@
    "level": "warning",
    "name": "Gold/silver ratio above 80",
    "active": true,
-   "detail": "Ratio is 83.0. High readings mean risk-off conditions."
+   "detail": "Ratio is 83.6. High readings mean risk-off conditions."
   },
   {
    "id": "dxy_band",
    "level": "warning",
    "name": "Dollar index outside 100-105",
    "active": false,
-   "detail": "DXY is 104.19. Below 100 is bullish for gold, above 105 is bearish."
+   "detail": "DXY is 104.27. Below 100 is bullish for gold, above 105 is bearish."
   },
   {
    "id": "two_year_move",
@@ -135,14 +135,14 @@
    "level": "warning",
    "name": "Gold below its 200-day average",
    "active": true,
-   "detail": "Gold $3,689 vs 200-day average $4,409. A long-term trend break."
+   "detail": "Gold $3,669 vs 200-day average $4,409. A long-term trend break."
   },
   {
    "id": "vix_high",
    "level": "warning",
    "name": "VIX fear gauge above 30",
    "active": false,
-   "detail": "VIX is 23.81. In a liquidity scare gold can fall with everything else (as in 2008)."
+   "detail": "VIX is 23.92. In a liquidity scare gold can fall with everything else (as in 2008)."
   },
   {
    "id": "regime_break",
@@ -739,7 +739,7 @@
    ],
    [
     "2026-11-30",
-    3689.10009765625
+    3668.89990234375
    ]
   ],
   "silver": [
@@ -1261,7 +1261,7 @@
    ],
    [
     "2026-11-30",
-    44.44499969482422
+    43.869998931884766
    ]
   ],
   "dxy": [
@@ -1783,7 +1783,7 @@
    ],
    [
     "2026-11-30",
-    104.19100189208984
+    104.2699966430664
    ]
   ],
   "usdinr": [
@@ -2305,14 +2305,10 @@
    ],
    [
     "2026-11-30",
-    92.51200103759766
+    92.31999969482422
    ]
   ],
   "vix": [
-   [
-    "2026-05-28",
-    15.739999771118164
-   ],
    [
     "2026-05-29",
     15.319999694824219
@@ -2828,6 +2824,10 @@
    [
     "2026-11-27",
     23.809999465942383
+   ],
+   [
+    "2026-11-30",
+    23.920000076293945
    ]
   ],
   "oil": [
@@ -3349,7 +3349,7 @@
    ],
    [
     "2026-11-30",
-    83.7300033569336
+    83.54000091552734
    ]
   ],
   "spx": [
