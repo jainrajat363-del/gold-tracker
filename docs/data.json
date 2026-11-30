@@ -1,36 +1,36 @@
 {
  "demo": false,
- "updated": "2026-11-28 11:48 UTC",
+ "updated": "2026-11-30 05:16 UTC",
  "readings": {
-  "gold": 3639.6,
-  "silver": 43.17,
-  "ratio": 84.3,
-  "dxy": 104.01,
+  "gold": 3702.2,
+  "silver": 44.62,
+  "ratio": 83.0,
+  "dxy": 104.12,
   "tips10": 2.73,
   "tips10_week_change": -0.15,
   "dgs2": 4.61,
   "dgs2_week_change": -0.19,
   "breakeven": 2.15,
-  "gold_date": "2026-11-27"
+  "gold_date": "2026-11-30"
  },
  "rules": [
   {
    "id": "gold_floor",
    "name": "Gold closes below $3,870",
    "active": true,
-   "detail": "Gold is $3,640. Below this level the next support is roughly $3,400-3,500."
+   "detail": "Gold is $3,702. Below this level the next support is roughly $3,400-3,500."
   },
   {
    "id": "ratio_high",
    "name": "Gold/silver ratio above 80",
    "active": true,
-   "detail": "Ratio is 84.3. High readings mean risk-off conditions."
+   "detail": "Ratio is 83.0. High readings mean risk-off conditions."
   },
   {
    "id": "dxy_band",
    "name": "Dollar index outside 100-105",
    "active": false,
-   "detail": "DXY is 104.01. Below 100 is bullish for gold, above 105 is bearish."
+   "detail": "DXY is 104.12. Below 100 is bullish for gold, above 105 is bearish."
   },
   {
    "id": "tips_move",
@@ -64,10 +64,6 @@
  ],
  "history": {
   "gold": [
-   [
-    "2026-05-26",
-    4502.2998046875
-   ],
    [
     "2026-05-27",
     4448.39990234375
@@ -583,13 +579,13 @@
    [
     "2026-11-27",
     3639.60009765625
+   ],
+   [
+    "2026-11-30",
+    3702.199951171875
    ]
   ],
   "silver": [
-   [
-    "2026-05-26",
-    76.30500030517578
-   ],
    [
     "2026-05-27",
     74.5989990234375
@@ -1105,13 +1101,13 @@
    [
     "2026-11-27",
     43.16699981689453
+   ],
+   [
+    "2026-11-30",
+    44.625
    ]
   ],
   "dxy": [
-   [
-    "2026-05-26",
-    99.16999816894531
-   ],
    [
     "2026-05-27",
     99.20999908447266
@@ -1627,6 +1623,10 @@
    [
     "2026-11-27",
     104.01000213623047
+   ],
+   [
+    "2026-11-30",
+    104.11900329589844
    ]
   ],
   "tips10": [
