@@ -1,10 +1,10 @@
 {
  "demo": false,
- "updated": "2026-12-25 02:19 UTC",
+ "updated": "2026-12-26 02:14 UTC",
  "readings": {
   "gold": 3646.7,
-  "silver": 42.75,
-  "ratio": 85.3,
+  "silver": 42.42,
+  "ratio": 86.0,
   "gold_date": "2026-12-24",
   "gold_day_pct": 0.78,
   "gold_week_pct": -2.35,
@@ -14,16 +14,16 @@
   "dgs2": 4.85,
   "dgs2_week_change": 0.18,
   "breakeven": 2.17,
-  "usdinr": 92.83,
-  "gold_inr_10g": 108834,
+  "usdinr": 92.85,
+  "gold_inr_10g": 108860,
   "tips5": 2.7,
   "curve": 0.19,
   "fedfunds": 4.14,
   "vix": 14.82,
   "oil": 80.93,
   "spx": 7431.0,
-  "gdx": 77.18,
-  "gold_inr_week_pct": -1.79
+  "gdx": 77.72,
+  "gold_inr_week_pct": -1.55
  },
  "trend": {
   "ma50": 3850.0,
@@ -39,7 +39,7 @@
   "drawdown_from_ath_pct": -30.9
  },
  "context": {
-  "ratio_percentile": 88,
+  "ratio_percentile": 89,
   "ratio_mean": 69.5,
   "years": 42
  },
@@ -114,7 +114,7 @@
    "level": "warning",
    "name": "Gold/silver ratio above 80",
    "active": true,
-   "detail": "Ratio is 85.3. High readings mean risk-off conditions."
+   "detail": "Ratio is 86.0. High readings mean risk-off conditions."
   },
   {
    "id": "dxy_band",
@@ -163,7 +163,7 @@
    "level": "warning",
    "name": "Price data looks out of date",
    "active": false,
-   "detail": "Latest gold price is from 2026-12-24 (1 days ago)."
+   "detail": "Latest gold price is from 2026-12-24 (2 days ago)."
   }
  ],
  "events": [
@@ -171,7 +171,7 @@
    "date": "2027-01-29",
    "name": "World Gold Council Q4 2026 Gold Demand Trends",
    "note": "Approximate date; central-bank buying figures. Check gold.org",
-   "days_until": 35
+   "days_until": 34
   }
  ],
  "alert_log": [
@@ -1326,7 +1326,7 @@
    ],
    [
     "2026-12-24",
-    42.75299835205078
+    42.42399978637695
    ]
   ],
   "dxy": [
@@ -1848,10 +1848,14 @@
    ],
    [
     "2026-12-24",
-    106.06400299072266
+    106.05999755859375
    ]
   ],
   "usdinr": [
+   [
+    "2026-06-26",
+    94.40039825439453
+   ],
    [
     "2026-06-29",
     94.36029815673828
@@ -2367,10 +2371,6 @@
    [
     "2026-12-24",
     92.8489990234375
-   ],
-   [
-    "2026-12-25",
-    92.8270034790039
    ]
   ],
   "vix": [
@@ -3941,10 +3941,6 @@
   ],
   "gdx": [
    [
-    "2026-06-22",
-    80.58618927001953
-   ],
-   [
     "2026-06-23",
     76.84581756591797
    ],
@@ -4459,6 +4455,10 @@
    [
     "2026-12-23",
     77.18000030517578
+   ],
+   [
+    "2026-12-24",
+    77.72000122070312
    ]
   ],
   "tips10": [
