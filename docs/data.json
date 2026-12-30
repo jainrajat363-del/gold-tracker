@@ -1,51 +1,51 @@
 {
  "demo": false,
- "updated": "2026-12-29 03:15 UTC",
+ "updated": "2026-12-30 08:16 UTC",
  "readings": {
-  "gold": 3623.7,
-  "silver": 42.49,
-  "ratio": 85.3,
-  "gold_date": "2026-12-28",
-  "gold_day_pct": -0.63,
-  "gold_week_pct": -1.47,
-  "dxy": 106.43,
+  "gold": 3574.4,
+  "silver": 41.61,
+  "ratio": 85.9,
+  "gold_date": "2026-12-30",
+  "gold_day_pct": 0.29,
+  "gold_week_pct": -0.91,
+  "dxy": 106.77,
   "tips10": 2.87,
-  "tips10_week_change": 0.01,
+  "tips10_week_change": 0.03,
   "dgs2": 4.85,
   "dgs2_week_change": 0.04,
-  "breakeven": 2.17,
-  "usdinr": 92.84,
-  "gold_inr_10g": 108162,
+  "breakeven": 2.18,
+  "usdinr": 93.69,
+  "gold_inr_10g": 107674,
   "tips5": 2.7,
-  "curve": 0.19,
+  "curve": 0.22,
   "fedfunds": 4.14,
-  "vix": 15.43,
-  "oil": 80.76,
-  "spx": 7419.0,
-  "gdx": 76.66,
-  "gold_inr_week_pct": -0.89
+  "vix": 15.55,
+  "oil": 78.11,
+  "spx": 7393.0,
+  "gdx": 75.25,
+  "gold_inr_week_pct": 0.5
  },
  "trend": {
-  "ma50": 3839.0,
-  "ma200": 4273.0,
+  "ma50": 3814.0,
+  "ma200": 4258.0,
   "above_ma50": false,
   "above_ma200": false,
   "high52": 5318.0,
   "low52": 3515.0,
-  "drawdown_from_52w_high_pct": -31.9,
+  "drawdown_from_52w_high_pct": -32.8,
   "new_52w_high": false,
   "new_52w_low": false,
   "ath_monthly": 5277.89,
-  "drawdown_from_ath_pct": -31.3
+  "drawdown_from_ath_pct": -32.3
  },
  "context": {
-  "ratio_percentile": 88,
+  "ratio_percentile": 89,
   "ratio_mean": 69.5,
   "years": 42
  },
  "regime": {
   "corr_tips": 0.12,
-  "corr_dxy": -0.23,
+  "corr_dxy": -0.25,
   "label": "broken"
  },
  "score": {
@@ -55,27 +55,27 @@
    {
     "name": "Real yields",
     "score": 0,
-    "why": "10-yr real yield +0.14 points over 20 days (falling is bullish)"
+    "why": "10-yr real yield +0.08 points over 20 days (falling is bullish)"
    },
    {
     "name": "US dollar",
     "score": -1,
-    "why": "DXY 106.4, +2.3% over 20 days (weaker is bullish)"
+    "why": "DXY 106.8, +2.0% over 20 days (weaker is bullish)"
    },
    {
     "name": "Fed path (2-yr yield)",
     "score": -1,
-    "why": "2-yr yield +0.24 points over 20 days (falling means fewer hikes, bullish)"
+    "why": "2-yr yield +0.16 points over 20 days (falling means fewer hikes, bullish)"
    },
    {
     "name": "Inflation expectations",
     "score": 0,
-    "why": "10-yr breakeven +0.02 points over 20 days (rising is bullish)"
+    "why": "10-yr breakeven +0.03 points over 20 days (rising is bullish)"
    },
    {
     "name": "Price trend",
     "score": -1,
-    "why": "Gold $3,624 vs 200-day average $4,273"
+    "why": "Gold $3,574 vs 200-day average $4,258"
    },
    {
     "name": "Central-bank buying (you set)",
@@ -100,28 +100,28 @@
    "level": "critical",
    "name": "Gold closes below $3,870",
    "active": true,
-   "detail": "Gold is $3,624. Below this the next support is roughly $3,400-3,500."
+   "detail": "Gold is $3,574. Below this the next support is roughly $3,400-3,500."
   },
   {
    "id": "tips_move",
    "level": "critical",
    "name": "10-yr real yield moved 0.25+ points in a week",
    "active": false,
-   "detail": "Real yield is 2.87% (+0.01 in 5 days). Falling is bullish for gold, rising is bearish."
+   "detail": "Real yield is 2.87% (+0.03 in 5 days). Falling is bullish for gold, rising is bearish."
   },
   {
    "id": "ratio_high",
    "level": "warning",
    "name": "Gold/silver ratio above 80",
    "active": true,
-   "detail": "Ratio is 85.3. High readings mean risk-off conditions."
+   "detail": "Ratio is 85.9. High readings mean risk-off conditions."
   },
   {
    "id": "dxy_band",
    "level": "warning",
    "name": "Dollar index outside 100-105",
    "active": true,
-   "detail": "DXY is 106.43. Below 100 is bullish for gold, above 105 is bearish."
+   "detail": "DXY is 106.77. Below 100 is bullish for gold, above 105 is bearish."
   },
   {
    "id": "two_year_move",
@@ -135,14 +135,14 @@
    "level": "warning",
    "name": "Gold below its 200-day average",
    "active": true,
-   "detail": "Gold $3,624 vs 200-day average $4,273. A long-term trend break."
+   "detail": "Gold $3,574 vs 200-day average $4,258. A long-term trend break."
   },
   {
    "id": "vix_high",
    "level": "warning",
    "name": "VIX fear gauge above 30",
    "active": false,
-   "detail": "VIX is 15.43. In a liquidity scare gold can fall with everything else (as in 2008)."
+   "detail": "VIX is 15.55. In a liquidity scare gold can fall with everything else (as in 2008)."
   },
   {
    "id": "regime_break",
@@ -163,7 +163,7 @@
    "level": "warning",
    "name": "Price data looks out of date",
    "active": false,
-   "detail": "Latest gold price is from 2026-12-28 (1 days ago)."
+   "detail": "Latest gold price is from 2026-12-30 (0 days ago)."
   }
  ],
  "events": [
@@ -171,7 +171,7 @@
    "date": "2027-01-29",
    "name": "World Gold Council Q4 2026 Gold Demand Trends",
    "note": "Approximate date; central-bank buying figures. Check gold.org",
-   "days_until": 31
+   "days_until": 30
   }
  ],
  "alert_log": [
@@ -293,14 +293,6 @@
  },
  "history": {
   "gold": [
-   [
-    "2026-06-24",
-    4008.800048828125
-   ],
-   [
-    "2026-06-25",
-    4047.60009765625
-   ],
    [
     "2026-06-26",
     4096.2998046875
@@ -811,18 +803,18 @@
    ],
    [
     "2026-12-28",
-    3623.699951171875
+    3603.10009765625
+   ],
+   [
+    "2026-12-29",
+    3564.199951171875
+   ],
+   [
+    "2026-12-30",
+    3574.39990234375
    ]
   ],
   "silver": [
-   [
-    "2026-06-24",
-    58.051998138427734
-   ],
-   [
-    "2026-06-25",
-    58.347999572753906
-   ],
    [
     "2026-06-26",
     59.21699905395508
@@ -1333,18 +1325,18 @@
    ],
    [
     "2026-12-28",
-    42.4900016784668
+    41.553001403808594
+   ],
+   [
+    "2026-12-29",
+    41.132999420166016
+   ],
+   [
+    "2026-12-30",
+    41.61000061035156
    ]
   ],
   "dxy": [
-   [
-    "2026-06-24",
-    101.61000061035156
-   ],
-   [
-    "2026-06-25",
-    101.43000030517578
-   ],
    [
     "2026-06-26",
     101.36000061035156
@@ -1855,18 +1847,18 @@
    ],
    [
     "2026-12-28",
-    106.43099975585938
+    106.4000015258789
+   ],
+   [
+    "2026-12-29",
+    106.80999755859375
+   ],
+   [
+    "2026-12-30",
+    106.76699829101562
    ]
   ],
   "usdinr": [
-   [
-    "2026-06-29",
-    94.36029815673828
-   ],
-   [
-    "2026-06-30",
-    94.79049682617188
-   ],
    [
     "2026-07-01",
     94.91799926757812
@@ -2378,13 +2370,17 @@
    [
     "2026-12-28",
     92.83910369873047
+   ],
+   [
+    "2026-12-29",
+    93.4999008178711
+   ],
+   [
+    "2026-12-30",
+    93.69499969482422
    ]
   ],
   "vix": [
-   [
-    "2026-06-26",
-    18.40999984741211
-   ],
    [
     "2026-06-29",
     17.649999618530273
@@ -2900,17 +2896,13 @@
    [
     "2026-12-28",
     15.430000305175781
+   ],
+   [
+    "2026-12-29",
+    15.550000190734863
    ]
   ],
   "oil": [
-   [
-    "2026-06-24",
-    70.33999633789062
-   ],
-   [
-    "2026-06-25",
-    71.91999816894531
-   ],
    [
     "2026-06-26",
     69.2300033569336
@@ -3421,14 +3413,18 @@
    ],
    [
     "2026-12-28",
-    80.76000213623047
+    79.88999938964844
+   ],
+   [
+    "2026-12-29",
+    78.93000030517578
+   ],
+   [
+    "2026-12-30",
+    78.11000061035156
    ]
   ],
   "spx": [
-   [
-    "2026-06-24",
-    7358.22021484375
-   ],
    [
     "2026-06-25",
     7357.490234375
@@ -3944,13 +3940,13 @@
    [
     "2026-12-28",
     7418.97021484375
+   ],
+   [
+    "2026-12-29",
+    7393.39990234375
    ]
   ],
   "gdx": [
-   [
-    "2026-06-24",
-    73.80799865722656
-   ],
    [
     "2026-06-25",
     74.87667846679688
@@ -4466,13 +4462,13 @@
    [
     "2026-12-28",
     76.66000366210938
+   ],
+   [
+    "2026-12-29",
+    75.25
    ]
   ],
   "tips10": [
-   [
-    "2026-06-18",
-    2.21
-   ],
    [
     "2026-06-22",
     2.28
@@ -4988,13 +4984,13 @@
    [
     "2026-12-24",
     2.87
+   ],
+   [
+    "2026-12-28",
+    2.87
    ]
   ],
   "breakeven": [
-   [
-    "2026-06-22",
-    2.23
-   ],
    [
     "2026-06-23",
     2.21
@@ -5510,13 +5506,13 @@
    [
     "2026-12-28",
     2.17
+   ],
+   [
+    "2026-12-29",
+    2.18
    ]
   ],
   "dgs2": [
-   [
-    "2026-06-18",
-    4.19
-   ],
    [
     "2026-06-22",
     4.24
@@ -6032,13 +6028,13 @@
    [
     "2026-12-24",
     4.85
+   ],
+   [
+    "2026-12-28",
+    4.85
    ]
   ],
   "tips5": [
-   [
-    "2026-06-18",
-    1.96
-   ],
    [
     "2026-06-22",
     2.01
@@ -6554,13 +6550,13 @@
    [
     "2026-12-24",
     2.7
+   ],
+   [
+    "2026-12-28",
+    2.7
    ]
   ],
   "curve": [
-   [
-    "2026-06-22",
-    0.27
-   ],
    [
     "2026-06-23",
     0.34
@@ -7076,21 +7072,13 @@
    [
     "2026-12-28",
     0.19
+   ],
+   [
+    "2026-12-29",
+    0.22
    ]
   ],
   "fedfunds": [
-   [
-    "2026-08-18",
-    3.63
-   ],
-   [
-    "2026-08-19",
-    3.63
-   ],
-   [
-    "2026-08-20",
-    3.63
-   ],
    [
     "2026-08-21",
     3.63
@@ -7597,6 +7585,18 @@
    ],
    [
     "2026-12-25",
+    4.14
+   ],
+   [
+    "2026-12-26",
+    4.14
+   ],
+   [
+    "2026-12-27",
+    4.14
+   ],
+   [
+    "2026-12-28",
     4.14
    ]
   ]
